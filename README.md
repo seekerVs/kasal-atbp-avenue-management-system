@@ -30,8 +30,8 @@
 
 ---
 
-![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo images/Picture1.jpg)
-![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo images/Picture11.jpg)
+![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture1.jpg)
+![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture11.jpg)
 <table>
   <tr>
     <td>
@@ -49,9 +49,9 @@
 
 </table>
 
-![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo images/Screenshot2026-11-27235242.png)
-![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo images/Screenshot2026-11-27233631.png)
-![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo images/Picture8.jpg)
+![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Screenshot2026-11-27235242.png)
+![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Screenshot2026-11-27233631.png)
+![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Picture8.jpg)
 
 <table>
   <tr>
