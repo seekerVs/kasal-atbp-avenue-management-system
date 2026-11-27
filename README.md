@@ -35,15 +35,15 @@
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture13.png" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture13.jpg" alt="Image">
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture12.png" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture12.jpg" alt="Image">
     </td>
   </tr>
     <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture10.png" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture10.jpg" alt="Image">
     </td>
   </tr>
 
@@ -51,28 +51,28 @@
 
 ![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Screenshot2026-11-27235242.png)
 ![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Screenshot2026-11-27233631.png)
-![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Picture8.jpg)
+![Image](https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/refs/heads/main/demo%20images/Picture8.png)
 
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture3.jpg" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture3.png" alt="Image">
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture4.jpg" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture4.png" alt="Image">
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture5.jpg" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture5.png" alt="Image">
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture6.jpg" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture6.png" alt="Image">
     </td>
   </tr>
     <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture7.jpg" alt="Image">
+      <img src="https://raw.githubusercontent.com/seekerVs/kasal-atbp-avenue-management-system/main/demo%20images/Picture7.png" alt="Image">
     </td>
   </tr>
 </table>
